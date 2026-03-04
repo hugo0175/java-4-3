@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+body{
+    background-color: black;
+}
+
+main{
+    width: 500px;
+    margin-inline: auto;
+    margin-top: 200px;
+    padding: auto;
+    display: block;
+    background-color: red;
+    text-align: center;
+}
+
+.boton{
+   position: relative;
+   display: block;
+  left:240px ;
+   
+}
